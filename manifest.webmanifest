@@ -1,0 +1,19 @@
+{
+  "name": "My Personal English Dictionary",
+  "short_name": "My Dictionary",
+  "description": "فرهنگ لغت شخصی انگلیسی با مرور هوشمند",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#172554",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
